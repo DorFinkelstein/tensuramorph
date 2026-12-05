@@ -1,0 +1,9 @@
+{
+  "message.tensuramorph.mimicked": "Mimicry: form of %s acquired!",
+
+  "tensuramorph.configuration.title": "TensuraMorph Configuration",
+  "tensuramorph.configuration.section.tensuramorph.common.toml": "TensuraMorph Configuration",
+  "tensuramorph.configuration.section.tensuramorph.common.toml.title": "TensuraMorph Configuration",
+  "tensuramorph.configuration.unlockThreshold": "Unlock Threshold",
+  "tensuramorph.configuration.disableRemorphedCreativeUnlockAll": "Disable ReMorphed Creative Unlock-All"
+}
